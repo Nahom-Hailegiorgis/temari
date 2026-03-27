@@ -1,0 +1,132 @@
+/* ─── Temari Global Styles ────────────────────────────────────────────────────
+   Theme tokens — change --temari-green or --temari-orange here to retheme globally.
+   ─────────────────────────────────────────────────────────────────────────── */
+
+:root {
+  /* ── PRIMARY COLOR TOKENS ── */
+  --temari-green: #4caf50;
+  --temari-green-bright: #76ff03;
+  --temari-green-dark: #1b5e20;
+  --temari-green-muted: #2e7d32;
+  --temari-orange: #ff9800;
+  --temari-orange-bright: #ffcc02;
+  --temari-orange-dark: #e65100;
+
+  /* ── BACKGROUNDS ── */
+  --bg-base: #0d1117;
+  --bg-surface: #161b22;
+  --bg-panel: #1c2128;
+  --bg-elevated: #21262d;
+  --bg-hover: #30363d;
+  --bg-active: #1f3a1f;
+
+  /* ── TEXT ── */
+  --text-primary: #e6edf3;
+  --text-secondary: #8b949e;
+  --text-muted: #484f58;
+  --text-code: #79c0ff;
+
+  /* ── BORDERS ── */
+  --border: #30363d;
+  --border-focus: var(--temari-green);
+
+  /* ── STATUS COLORS ── */
+  --color-success: var(--temari-green);
+  --color-warning: var(--temari-orange);
+  --color-error: #f85149;
+  --color-info: #58a6ff;
+
+  /* ── FONTS ── */
+  --font-ui: 'Nunito', sans-serif;
+  --font-code: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* ── SPACING / RADIUS ── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* ── TRANSITIONS ── */
+  --transition: 150ms ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--bg-elevated); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--bg-hover); }
+
+/* Focus ring */
+*:focus-visible { outline: 2px solid var(--temari-green); outline-offset: 2px; }
+
+/* Code text */
+code, pre { font-family: var(--font-code); }
+
+/* Buttons base */
+button {
+  font-family: var(--font-ui);
+  cursor: pointer;
+  border: none;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition), color var(--transition);
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+/* Input base */
+input, textarea, select {
+  font-family: var(--font-ui);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  outline: none;
+  transition: border-color var(--transition);
+}
+input:focus, textarea:focus, select:focus { border-color: var(--temari-green); }
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@keyframes fadeInSlow { from { opacity: 0; } to { opacity: 1; } }
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+@keyframes slideInRight { from { opacity: 0; transform: translateX(20px); } to { opacity: 1; transform: none; } }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(76,175,80,0.4); } 50% { box-shadow: 0 0 0 6px rgba(76,175,80,0); } }
+@keyframes typeFade {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes arrowBlink {
+  0%, 100% { opacity: 1; filter: drop-shadow(0 0 4px var(--temari-orange)); }
+  50% { opacity: 0.5; filter: none; }
+}
+
+.animate-fadeIn { animation: fadeIn 0.25s ease forwards; }
+.animate-slideInRight { animation: slideInRight 0.25s ease forwards; }
+.animate-pulse { animation: pulse 2s infinite; }
+
+/* Tooltip */
+.tooltip {
+  position: fixed;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 8px 12px;
+  font-size: 12px;
+  max-width: 260px;
+  z-index: 9999;
+  pointer-events: none;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+}

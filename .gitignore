@@ -1,0 +1,9 @@
+node_modules/
+config/.env
+projects/
+logs/*.jsonl
+saves/
+frontend/build/
+frontend/node_modules/
+.DS_Store
+*.log

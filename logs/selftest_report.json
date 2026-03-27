@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-03-17T01:50:54.451Z",
+  "allPassed": true,
+  "results": [
+    {
+      "id": "snake_js",
+      "status": "pass",
+      "output": "🔍 Snake JS Template Selftest\n────────────────────────────────────────\n  ✅ PASS: starter/index.html exists\n  ✅ PASS: starter/game.js exists\n  ✅ PASS: game.js syntax is valid (node --check)\n  ✅ PASS: game.js contains canvas usage\n  ✅ PASS: game.js contains snake array\n  ✅ PASS: game.js contains spawnFood function\n  ✅ PASS: index.html references game.js\n  ✅ PASS: index.html has canvas element\n  ✅ PASS: No Python code in JS template\n────────────────────────────────────────\n✅ ALL TESTS PASSED (9/9)\n"
+    },
+    {
+      "id": "tictactoe_js",
+      "status": "pass",
+      "output": "🔍 Tic Tac Toe JS Template Selftest\n────────────────────────────────────────\n  ✅ PASS: starter/game.js exists\n  ✅ PASS: game.js syntax valid\n  ✅ PASS: Contains WIN_LINES\n  ✅ PASS: Contains checkWinner function\n  ✅ PASS: Contains aiMove function\n  ✅ PASS: checkWinner detects X win correctly\n  ✅ PASS: checkWinner detects draw\n  ✅ PASS: No Python code in JS template\n────────────────────────────────────────\n✅ ALL TESTS PASSED (8/8)\n"
+    },
+    {
+      "id": "flappy_js",
+      "status": "pass",
+      "output": "🔍 Flappy JS Template Selftest\n────────────────────────────────────────\n  ✅ PASS: starter/game.js exists\n  ✅ PASS: game.js syntax valid\n  ✅ PASS: Contains gravity\n  ✅ PASS: Contains rectsOverlap (collision)\n  ✅ PASS: Contains requestAnimationFrame\n  ✅ PASS: Contains pipe spawn logic\n  ✅ PASS: rectsOverlap works correctly\n  ✅ PASS: No Python code\n────────────────────────────────────────\n✅ ALL TESTS PASSED (8/8)\n"
+    },
+    {
+      "id": "tictactoe_py",
+      "status": "pass",
+      "output": "Tic Tac Toe Python Template Selftest\r\n----------------------------------------\r\n  PASS: starter/main.py exists\r\n  PASS: Python syntax valid\r\n  PASS: Contains WIN_LINES\r\n  PASS: Contains check_winner function\r\n  PASS: Contains ai_move function\r\n  PASS: No JavaScript code in Python template\r\n  PASS: check_winner logic correct\r\n  PASS: AI blocks player win\r\n----------------------------------------\r\nALL TESTS PASSED (8/8)\r\n"
+    },
+    {
+      "id": "snake_py",
+      "status": "pass",
+      "output": "Snake Python (tkinter) Template Selftest\r\n----------------------------------------\r\n  PASS: starter/main.py exists\r\n  PASS: Python syntax valid\r\n  PASS: Uses tkinter (no pip needed)\r\n  PASS: Has SnakeGame class\r\n  PASS: Has spawn_food function\r\n  PASS: Has collision detection\r\n  PASS: Has food eating logic\r\n  PASS: No JavaScript code\r\n  PASS: Food never spawns on snake\r\n----------------------------------------\r\nALL TESTS PASSED (9/9)\r\n"
+    }
+  ]
+}

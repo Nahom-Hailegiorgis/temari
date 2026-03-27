@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <style>
+    body {
+      background: #1a1a2e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      font-family: monospace;
+      color: #e0e0e0;
+    }
+    #score {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #4caf50;
+    }
+    #canvas {
+      border: 3px solid #4caf50;
+      background: #0d0d1a;
+    }
+    #message {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #ff9800;
+    }
+  </style>
+</head>
+<body>
+  <div id="score">Score: 0</div>
+  <canvas id="canvas" width="400" height="400"></canvas>
+  <div id="message">Press any arrow key to start!</div>
+  <script src="game.js"></script>
+</body>
+</html>
